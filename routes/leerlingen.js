@@ -5,6 +5,7 @@ const ctrLeerlingen = require("../controller/ctrlLeerling");
 const routes = express.Router();
 
 // maak mijn endpoints aan
+// types van endpoint: GET POST PATCH DELETE
 routes.get("/", ctrLeerlingen.getAll);
 routes.get("/getOne/:id", ctrLeerlingen.getOne);
 routes.post("/getOneP", ctrLeerlingen.getOneP);
